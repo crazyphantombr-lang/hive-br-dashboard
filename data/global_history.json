@@ -3966,14 +3966,14 @@
     "script_version": "2.32.0"
   },
   "2026-11-29": {
-    "total_votes": 11,
+    "total_votes": 7,
     "trail_count": 79,
-    "active_brazilians": 34,
-    "total_hp": 49983.22,
-    "total_delegated_hp": 33573.75,
+    "active_brazilians": 33,
+    "total_hp": 49984.7,
+    "total_delegated_hp": 33574.74,
     "active_members": 286,
     "market": {
-      "hive_usd": 0.03387473,
+      "hive_usd": 0.03349175,
       "usd_brl": null
     },
     "script_version": "2.32.0"
