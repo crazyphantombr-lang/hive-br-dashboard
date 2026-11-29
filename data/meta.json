@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-29T14:56:51.076Z",
+  "last_updated": "2026-11-29T15:02:00.516Z",
   "versions": {
     "backend": "2.32.0",
     "node_env": "v18.20.8"
   },
   "total_delegators": 56,
-  "total_hp": 33573.73799999998,
-  "project_account_hp": 16409.470036593328,
+  "total_hp": 33573.74899999999,
+  "project_account_hp": 16409.474961518532,
   "total_hbr_staked": 5702.164065579997,
   "curation_trail_count": 79,
   "active_community_members": 286,
@@ -79,12 +79,12 @@
   ],
   "top_grower": {
     "delegator": "matheusggr",
-    "growth": 25.15600000000086,
+    "growth": 25.15899999999965,
     "old_hp": 10491.74,
-    "current_hp": 10516.896
+    "current_hp": 10516.899
   },
   "market": {
-    "hive_usd": 0.03397359,
+    "hive_usd": 0.03387473,
     "usd_brl": null
   }
 }
