@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T10:29:19.234Z",
+  "last_updated": "2026-12-05T02:43:50.297Z",
   "targets": [
     "igormuba",
     "nexo.witness",
@@ -811,7 +811,7 @@
       "nexo.witness": false,
       "mengao": false,
       "fernandosoder": false,
-      "perfilbrasil": true
+      "perfilbrasil": false
     },
     "dudutaulois": {
       "igormuba": false,
