@@ -1,90 +1,90 @@
 {
-  "last_updated": "2026-12-13T11:40:27.975Z",
+  "last_updated": "2026-12-13T20:48:58.654Z",
   "versions": {
     "backend": "2.32.0",
     "node_env": "v18.20.8"
   },
   "total_delegators": 56,
-  "total_hp": 33612.95399999999,
-  "project_account_hp": 16487.587685264363,
+  "total_hp": 33614.04900000001,
+  "project_account_hp": 16488.122353565956,
   "total_hbr_staked": 5718.197065579997,
   "curation_trail_count": 79,
   "active_community_members": 286,
   "active_brazilians": 34,
-  "votes_24h": 18,
-  "votes_month_current": 153,
+  "votes_24h": 12,
+  "votes_month_current": 155,
   "votes_month_prev1": 375,
   "votes_month_prev2": 346,
   "activity_log": [
     {
       "user": "matheusggr",
       "old_val": 10516.33,
-      "new_val": 10529.18,
-      "diff": 12.85
+      "new_val": 10529.52,
+      "diff": 13.19
     },
     {
       "user": "tfranzini",
       "old_val": 3204.84,
-      "new_val": 3208.76,
-      "diff": 3.92
+      "new_val": 3208.86,
+      "diff": 4.02
     },
     {
       "user": "wiseagent",
       "old_val": 2517.61,
-      "new_val": 2520.68,
-      "diff": 3.07
+      "new_val": 2520.77,
+      "diff": 3.16
     },
     {
       "user": "mengao",
       "old_val": 2073.73,
-      "new_val": 2076.26,
-      "diff": 2.53
+      "new_val": 2076.33,
+      "diff": 2.6
     },
     {
       "user": "shiftrox",
       "old_val": 1103.34,
-      "new_val": 1104.69,
-      "diff": 1.35
+      "new_val": 1104.72,
+      "diff": 1.38
     },
     {
       "user": "rimurutempest",
       "old_val": 1069.96,
-      "new_val": 1071.27,
-      "diff": 1.31
+      "new_val": 1071.3,
+      "diff": 1.34
     },
     {
       "user": "gwajnberg",
       "old_val": 1061.51,
-      "new_val": 1062.81,
-      "diff": 1.3
+      "new_val": 1062.84,
+      "diff": 1.33
     },
     {
       "user": "kaibagt",
       "old_val": 1050.51,
-      "new_val": 1051.79,
-      "diff": 1.28
+      "new_val": 1051.83,
+      "diff": 1.32
     },
     {
       "user": "elderdark",
       "old_val": 1046.37,
-      "new_val": 1047.65,
-      "diff": 1.28
+      "new_val": 1047.68,
+      "diff": 1.32
     },
     {
       "user": "blessskateshop",
       "old_val": 1025.08,
-      "new_val": 1026.33,
-      "diff": 1.25
+      "new_val": 1026.37,
+      "diff": 1.29
     }
   ],
   "top_grower": {
     "delegator": "matheusggr",
-    "growth": 25.820999999999913,
+    "growth": 26.162000000000262,
     "old_hp": 10503.36,
-    "current_hp": 10529.181
+    "current_hp": 10529.522
   },
   "market": {
-    "hive_usd": 0.02867297,
+    "hive_usd": 0.02874205,
     "usd_brl": null
   }
 }
