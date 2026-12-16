@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-16T20:43:16.574Z",
+  "last_updated": "2026-12-16T23:45:04.419Z",
   "versions": {
     "backend": "2.32.0",
     "node_env": "v18.20.8"
   },
   "total_delegators": 56,
-  "total_hp": 33659.95900000004,
-  "project_account_hp": 16570.268194535973,
+  "total_hp": 33660.320000000014,
+  "project_account_hp": 16570.88780441551,
   "total_hbr_staked": 5718.197065579997,
   "curation_trail_count": 79,
   "active_community_members": 286,
   "active_brazilians": 34,
-  "votes_24h": 7,
-  "votes_month_current": 188,
+  "votes_24h": 9,
+  "votes_month_current": 193,
   "votes_month_prev1": 375,
   "votes_month_prev2": 346,
   "activity_log": [
@@ -25,56 +25,56 @@
     {
       "user": "matheusggr",
       "old_val": 10518.61,
-      "new_val": 10532.2,
-      "diff": 13.59
+      "new_val": 10532.31,
+      "diff": 13.7
     },
     {
       "user": "tfranzini",
       "old_val": 3205.54,
-      "new_val": 3209.68,
-      "diff": 4.14
+      "new_val": 3209.72,
+      "diff": 4.17
     },
     {
       "user": "wiseagent",
       "old_val": 2518.16,
-      "new_val": 2521.41,
-      "diff": 3.25
+      "new_val": 2521.43,
+      "diff": 3.28
     },
     {
       "user": "mengao",
       "old_val": 2074.18,
-      "new_val": 2076.86,
-      "diff": 2.68
+      "new_val": 2076.88,
+      "diff": 2.7
     },
     {
       "user": "shiftrox",
       "old_val": 1103.58,
-      "new_val": 1105.01,
-      "diff": 1.43
+      "new_val": 1105.02,
+      "diff": 1.44
     },
     {
       "user": "rimurutempest",
       "old_val": 1070.19,
-      "new_val": 1071.57,
-      "diff": 1.38
+      "new_val": 1071.59,
+      "diff": 1.39
     },
     {
       "user": "gwajnberg",
       "old_val": 1061.74,
-      "new_val": 1063.11,
-      "diff": 1.37
+      "new_val": 1063.12,
+      "diff": 1.38
     },
     {
       "user": "kaibagt",
       "old_val": 1050.74,
-      "new_val": 1052.09,
-      "diff": 1.36
+      "new_val": 1052.11,
+      "diff": 1.37
     },
     {
       "user": "elderdark",
       "old_val": 1046.6,
-      "new_val": 1047.95,
-      "diff": 1.35
+      "new_val": 1047.96,
+      "diff": 1.36
     }
   ],
   "top_grower": {
@@ -84,7 +84,7 @@
     "current_hp": 50.005
   },
   "market": {
-    "hive_usd": 0.02741307,
+    "hive_usd": 0.02755392,
     "usd_brl": null
   }
 }
