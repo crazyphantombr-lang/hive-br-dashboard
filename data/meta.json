@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-18T21:31:17.864Z",
+  "last_updated": "2026-12-18T21:34:58.915Z",
   "versions": {
     "backend": "2.32.0",
     "node_env": "v18.20.8"
   },
   "total_delegators": 56,
-  "total_hp": 33665.78,
-  "project_account_hp": 16582.88297383644,
+  "total_hp": 33665.78699999999,
+  "project_account_hp": 16582.886608423843,
   "total_hbr_staked": 5718.197065579997,
   "curation_trail_count": 79,
   "active_community_members": 286,
   "active_brazilians": 34,
-  "votes_24h": 12,
-  "votes_month_current": 211,
+  "votes_24h": 13,
+  "votes_month_current": 212,
   "votes_month_prev1": 375,
   "votes_month_prev2": 346,
   "activity_log": [
@@ -84,7 +84,7 @@
     "current_hp": 50.013
   },
   "market": {
-    "hive_usd": 0.02993494,
+    "hive_usd": 0.03016671,
     "usd_brl": null
   }
 }
