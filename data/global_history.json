@@ -4242,11 +4242,11 @@
     "total_votes": 12,
     "trail_count": 79,
     "active_brazilians": 33,
-    "total_hp": 50255.43,
-    "total_delegated_hp": 33670.31,
+    "total_hp": 50255.44,
+    "total_delegated_hp": 33670.32,
     "active_members": 286,
     "market": {
-      "hive_usd": null,
+      "hive_usd": 0.02959302,
       "usd_brl": null
     },
     "script_version": "2.32.0"
