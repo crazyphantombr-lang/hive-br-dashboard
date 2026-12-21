@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-21T14:04:03.535Z",
+  "last_updated": "2026-12-21T14:13:19.862Z",
   "versions": {
     "backend": "2.32.0",
     "node_env": "v18.20.8"
   },
   "total_delegators": 55,
-  "total_hp": 32625.106999999993,
-  "project_account_hp": 16586.675017968813,
+  "total_hp": 32625.121999999992,
+  "project_account_hp": 16586.684049024352,
   "total_hbr_staked": 5718.197065579997,
   "curation_trail_count": 78,
   "active_community_members": 286,
@@ -84,7 +84,7 @@
     "current_hp": 50.025
   },
   "market": {
-    "hive_usd": 0.02807251,
+    "hive_usd": 0.028249,
     "usd_brl": null
   }
 }
