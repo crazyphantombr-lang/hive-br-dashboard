@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-21T03:45:06.241Z",
+  "last_updated": "2026-12-21T03:56:40.500Z",
   "versions": {
     "backend": "2.32.0",
     "node_env": "v18.20.8"
   },
   "total_delegators": 56,
-  "total_hp": 33672.24500000001,
-  "project_account_hp": 16586.068314528027,
+  "total_hp": 33672.270000000004,
+  "project_account_hp": 16586.079619333646,
   "total_hbr_staked": 5718.197065579997,
   "curation_trail_count": 78,
   "active_community_members": 286,
@@ -25,14 +25,14 @@
     {
       "user": "matheusggr",
       "old_val": 10523.4,
-      "new_val": 10536.04,
-      "diff": 12.64
+      "new_val": 10536.05,
+      "diff": 12.65
     },
     {
       "user": "tfranzini",
       "old_val": 3207,
-      "new_val": 3210.85,
-      "diff": 3.85
+      "new_val": 3210.86,
+      "diff": 3.86
     },
     {
       "user": "wiseagent",
@@ -43,8 +43,8 @@
     {
       "user": "mengao",
       "old_val": 2075.12,
-      "new_val": 2077.61,
-      "diff": 2.49
+      "new_val": 2077.62,
+      "diff": 2.5
     },
     {
       "user": "shiftrox",
@@ -55,8 +55,8 @@
     {
       "user": "rimurutempest",
       "old_val": 1070.68,
-      "new_val": 1071.96,
-      "diff": 1.28
+      "new_val": 1071.97,
+      "diff": 1.29
     },
     {
       "user": "gwajnberg",
@@ -73,8 +73,8 @@
     {
       "user": "elderdark",
       "old_val": 1047.08,
-      "new_val": 1048.33,
-      "diff": 1.25
+      "new_val": 1048.34,
+      "diff": 1.26
     }
   ],
   "top_grower": {
@@ -84,7 +84,7 @@
     "current_hp": 50.023
   },
   "market": {
-    "hive_usd": 0.02860903,
+    "hive_usd": 0.02857301,
     "usd_brl": null
   }
 }
