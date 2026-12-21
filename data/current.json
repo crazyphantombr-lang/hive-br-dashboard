@@ -1,8 +1,8 @@
 [
   {
     "delegator": "matheusggr",
-    "delegated_hp": 10536.051,
-    "total_account_hp": 30591.068830342654,
+    "delegated_hp": 10536.43,
+    "total_account_hp": 30592.16697294464,
     "token_balance": 2428.449,
     "country_code": "BR_CERT",
     "last_user_post": "2023-07-11T21:49:54",
@@ -13,8 +13,8 @@
   },
   {
     "delegator": "tfranzini",
-    "delegated_hp": 3210.855,
-    "total_account_hp": 4085.9808917188752,
+    "delegated_hp": 3210.97,
+    "total_account_hp": 4086.127568179021,
     "token_balance": 514.893,
     "country_code": "BR_CERT",
     "last_user_post": "2026-02-25T16:42:36",
@@ -25,8 +25,8 @@
   },
   {
     "delegator": "wiseagent",
-    "delegated_hp": 2522.329,
-    "total_account_hp": 131410.806658944,
+    "delegated_hp": 2522.42,
+    "total_account_hp": 131415.76798062408,
     "token_balance": 200,
     "country_code": "BR_CERT",
     "last_user_post": "2026-12-21T01:51:00",
@@ -37,8 +37,8 @@
   },
   {
     "delegator": "mengao",
-    "delegated_hp": 2077.616,
-    "total_account_hp": 50638.031596688794,
+    "delegated_hp": 2077.691,
+    "total_account_hp": 50653.58163796151,
     "token_balance": 200.80588465,
     "country_code": "BR_CERT",
     "last_user_post": "2026-12-13T16:52:54",
@@ -49,8 +49,8 @@
   },
   {
     "delegator": "shiftrox",
-    "delegated_hp": 1105.409,
-    "total_account_hp": 47254.752304823254,
+    "delegated_hp": 1105.449,
+    "total_account_hp": 47260.04978704018,
     "token_balance": 237.478,
     "country_code": "BR_CERT",
     "last_user_post": "2026-12-20T22:43:30",
@@ -61,8 +61,8 @@
   },
   {
     "delegator": "rimurutempest",
-    "delegated_hp": 1071.966,
-    "total_account_hp": 17920.612359438255,
+    "delegated_hp": 1072.005,
+    "total_account_hp": 17921.255664449756,
     "token_balance": 200.20995677,
     "country_code": "BR_CERT",
     "last_user_post": "2026-12-20T20:59:48",
@@ -73,8 +73,8 @@
   },
   {
     "delegator": "gwajnberg",
-    "delegated_hp": 1063.5,
-    "total_account_hp": 42975.98550077306,
+    "delegated_hp": 1063.538,
+    "total_account_hp": 42989.337412731096,
     "token_balance": 150.48400001,
     "country_code": "BR_CERT",
     "last_user_post": "2026-12-20T19:32:03",
@@ -85,8 +85,8 @@
   },
   {
     "delegator": "kaibagt",
-    "delegated_hp": 1052.479,
-    "total_account_hp": 7171.2932073975135,
+    "delegated_hp": 1052.516,
+    "total_account_hp": 7171.550638827127,
     "token_balance": 191.67131016,
     "country_code": "BR_CERT",
     "last_user_post": "2026-08-30T19:50:03",
@@ -96,21 +96,9 @@
     "last_vote_date": null
   },
   {
-    "delegator": "elderdark",
-    "delegated_hp": 1048.335,
-    "total_account_hp": 16012.161099366056,
-    "token_balance": 130.47239327,
-    "country_code": "BR_CERT",
-    "last_user_post": "2026-12-21T01:08:09",
-    "next_withdrawal": "1969-12-31T23:59:59",
-    "timestamp": "2025-05-08T02:36:12.000Z",
-    "in_curation_trail": true,
-    "last_vote_date": "2026-12-20T23:48:03Z"
-  },
-  {
     "delegator": "blessskateshop",
-    "delegated_hp": 1027.004,
-    "total_account_hp": 5185.652062346332,
+    "delegated_hp": 1027.041,
+    "total_account_hp": 5185.95526145794,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2026-12-16T21:58:12",
@@ -121,8 +109,8 @@
   },
   {
     "delegator": "michupa",
-    "delegated_hp": 1011.473,
-    "total_account_hp": 43869.47058233284,
+    "delegated_hp": 1011.509,
+    "total_account_hp": 43873.26728547769,
     "token_balance": 203.57372422,
     "country_code": "BR_CERT",
     "last_user_post": "2026-12-18T21:56:21",
@@ -133,8 +121,8 @@
   },
   {
     "delegator": "pablito.saldo",
-    "delegated_hp": 636.845,
-    "total_account_hp": 3320.2045168095556,
+    "delegated_hp": 636.868,
+    "total_account_hp": 3320.457757620123,
     "token_balance": 51.915,
     "country_code": "BR_CERT",
     "last_user_post": "2026-10-22T01:15:33",
@@ -145,8 +133,8 @@
   },
   {
     "delegator": "xvlad",
-    "delegated_hp": 553.719,
-    "total_account_hp": 6586.9895521508,
+    "delegated_hp": 553.739,
+    "total_account_hp": 6587.23901381462,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2026-12-17T12:05:51",
@@ -157,8 +145,8 @@
   },
   {
     "delegator": "legalizabrazil",
-    "delegated_hp": 552.654,
-    "total_account_hp": 716.2608000713141,
+    "delegated_hp": 552.674,
+    "total_account_hp": 716.286512036563,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2024-11-24T13:51:27",
@@ -169,8 +157,8 @@
   },
   {
     "delegator": "wagnertamanaha",
-    "delegated_hp": 510.513,
-    "total_account_hp": 4533.042655735083,
+    "delegated_hp": 510.531,
+    "total_account_hp": 4533.205380590644,
     "token_balance": 12,
     "country_code": "BR",
     "last_user_post": "2026-05-01T02:47:15",
@@ -181,20 +169,20 @@
   },
   {
     "delegator": "ricestrela",
-    "delegated_hp": 509.011,
-    "total_account_hp": 5242.277548817203,
+    "delegated_hp": 509.03,
+    "total_account_hp": 5242.548766448968,
     "token_balance": 69.83872072,
     "country_code": "PT",
-    "last_user_post": "2026-12-19T09:51:57",
+    "last_user_post": "2026-12-21T11:18:12",
     "next_withdrawal": "1969-12-31T23:59:59",
     "timestamp": "2026-05-10T06:31:36.000Z",
     "in_curation_trail": true,
-    "last_vote_date": "2026-12-19T12:31:00Z"
+    "last_vote_date": "2026-12-21T12:28:39Z"
   },
   {
     "delegator": "lobaobh",
-    "delegated_hp": 423.263,
-    "total_account_hp": 715.8939413069952,
+    "delegated_hp": 423.278,
+    "total_account_hp": 715.926642947512,
     "token_balance": 57.858,
     "country_code": "BR_CERT",
     "last_user_post": "2025-04-17T05:12:48",
@@ -205,8 +193,8 @@
   },
   {
     "delegator": "coyotelation",
-    "delegated_hp": 420.766,
-    "total_account_hp": 5924.742945865399,
+    "delegated_hp": 420.781,
+    "total_account_hp": 5924.95562926887,
     "token_balance": 31.038,
     "country_code": "BR_CERT",
     "last_user_post": "2026-08-02T11:55:24",
@@ -217,8 +205,8 @@
   },
   {
     "delegator": "crazyphantombr",
-    "delegated_hp": 307.143,
-    "total_account_hp": 12846.253579350785,
+    "delegated_hp": 307.154,
+    "total_account_hp": 12846.714727616303,
     "token_balance": 323.90317843,
     "country_code": "BR_CERT",
     "last_user_post": "2026-12-16T20:44:24",
@@ -229,8 +217,8 @@
   },
   {
     "delegator": "suzanne7",
-    "delegated_hp": 304.67,
-    "total_account_hp": 54730.70747093953,
+    "delegated_hp": 304.681,
+    "total_account_hp": 54732.672165989716,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-12-14T06:53:27",
@@ -241,8 +229,8 @@
   },
   {
     "delegator": "markitoelias",
-    "delegated_hp": 250.647,
-    "total_account_hp": 290.73586540840677,
+    "delegated_hp": 250.656,
+    "total_account_hp": 290.74630209636626,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-12-06T09:44:27",
@@ -253,8 +241,8 @@
   },
   {
     "delegator": "nane-qts",
-    "delegated_hp": 230.346,
-    "total_account_hp": 662.014500386333,
+    "delegated_hp": 230.354,
+    "total_account_hp": 662.0382650455556,
     "token_balance": 40.257,
     "country_code": "BR",
     "last_user_post": "2024-01-03T02:35:03",
@@ -265,8 +253,8 @@
   },
   {
     "delegator": "thomashnblum",
-    "delegated_hp": 223.009,
-    "total_account_hp": 693.6508534337784,
+    "delegated_hp": 223.017,
+    "total_account_hp": 693.6757537586832,
     "token_balance": 26.461,
     "country_code": "BR_CERT",
     "last_user_post": "2026-01-17T20:56:54",
@@ -277,8 +265,8 @@
   },
   {
     "delegator": "viniciotricolor",
-    "delegated_hp": 221.719,
-    "total_account_hp": 1125.2993109980694,
+    "delegated_hp": 221.727,
+    "total_account_hp": 1125.4077099861536,
     "token_balance": 27.123,
     "country_code": "BR",
     "last_user_post": "2026-12-16T04:49:36",
@@ -289,8 +277,8 @@
   },
   {
     "delegator": "syel25",
-    "delegated_hp": 219.282,
-    "total_account_hp": 2185.35759709662,
+    "delegated_hp": 219.29,
+    "total_account_hp": 2185.436045950148,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-06-30T14:50:33",
@@ -301,8 +289,8 @@
   },
   {
     "delegator": "felipefabar",
-    "delegated_hp": 217.029,
-    "total_account_hp": 998.5459091200237,
+    "delegated_hp": 217.037,
+    "total_account_hp": 998.581754412286,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-06-24T13:13:27",
@@ -313,8 +301,8 @@
   },
   {
     "delegator": "adncabrera",
-    "delegated_hp": 204.181,
-    "total_account_hp": 1767.918073384296,
+    "delegated_hp": 204.189,
+    "total_account_hp": 1767.9855388109615,
     "token_balance": 3.51600001,
     "country_code": "CU",
     "last_user_post": "2026-04-03T15:43:12",
@@ -325,8 +313,8 @@
   },
   {
     "delegator": "grafvisionsp",
-    "delegated_hp": 202.866,
-    "total_account_hp": 2359.512376862986,
+    "delegated_hp": 202.874,
+    "total_account_hp": 2359.597077436062,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-07-07T01:53:57",
@@ -337,8 +325,8 @@
   },
   {
     "delegator": "lincemarrom",
-    "delegated_hp": 166.187,
-    "total_account_hp": 807.2971238493751,
+    "delegated_hp": 166.193,
+    "total_account_hp": 807.3261037901897,
     "token_balance": 26.76524818,
     "country_code": "BR_CERT",
     "last_user_post": "2025-04-26T21:09:51",
@@ -349,8 +337,8 @@
   },
   {
     "delegator": "reibar",
-    "delegated_hp": 159.669,
-    "total_account_hp": 350.6809496744829,
+    "delegated_hp": 159.675,
+    "total_account_hp": 350.693538240534,
     "token_balance": 25.58,
     "country_code": "BR_CERT",
     "last_user_post": "2025-10-15T23:50:03",
@@ -361,8 +349,8 @@
   },
   {
     "delegator": "sinvistaalsol",
-    "delegated_hp": 159.42,
-    "total_account_hp": 159.59630746069294,
+    "delegated_hp": 159.425,
+    "total_account_hp": 159.60203656762005,
     "token_balance": 0,
     "country_code": "VE",
     "last_user_post": "2020-12-27T19:35:18",
@@ -373,8 +361,8 @@
   },
   {
     "delegator": "ogechukwu-martha",
-    "delegated_hp": 135.031,
-    "total_account_hp": 345.13945327447084,
+    "delegated_hp": 135.036,
+    "total_account_hp": 345.1518429147077,
     "token_balance": 0,
     "country_code": "NG",
     "last_user_post": "2026-01-22T04:48:54",
@@ -385,8 +373,8 @@
   },
   {
     "delegator": "jaopalas",
-    "delegated_hp": 120.631,
-    "total_account_hp": 469.837495354568,
+    "delegated_hp": 120.635,
+    "total_account_hp": 469.85436134158266,
     "token_balance": 8.516,
     "country_code": "BR_CERT",
     "last_user_post": "2026-11-26T03:29:21",
@@ -397,8 +385,8 @@
   },
   {
     "delegator": "dreloop07",
-    "delegated_hp": 112.148,
-    "total_account_hp": 1380.3449580196204,
+    "delegated_hp": 112.152,
+    "total_account_hp": 1380.3945089396045,
     "token_balance": 6.733,
     "country_code": "BR",
     "last_user_post": "2026-12-18T13:19:21",
@@ -409,8 +397,8 @@
   },
   {
     "delegator": "underlock",
-    "delegated_hp": 111.825,
-    "total_account_hp": 11345.604678552174,
+    "delegated_hp": 111.829,
+    "total_account_hp": 11346.242049054448,
     "token_balance": 25.31899872,
     "country_code": "BR_CERT",
     "last_user_post": "2026-10-31T01:02:33",
@@ -421,8 +409,8 @@
   },
   {
     "delegator": "imagemvirtual",
-    "delegated_hp": 111.735,
-    "total_account_hp": 129.45165490308426,
+    "delegated_hp": 111.739,
+    "total_account_hp": 129.45630189263326,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2019-05-30T15:46:30",
@@ -433,8 +421,8 @@
   },
   {
     "delegator": "giovanalrico",
-    "delegated_hp": 111.735,
-    "total_account_hp": 126.53569818396612,
+    "delegated_hp": 111.739,
+    "total_account_hp": 126.54024049798656,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2019-04-23T00:46:03",
@@ -445,8 +433,8 @@
   },
   {
     "delegator": "mauriciolimax",
-    "delegated_hp": 110.723,
-    "total_account_hp": 1998.8887999101294,
+    "delegated_hp": 110.727,
+    "total_account_hp": 1998.960555001787,
     "token_balance": 13.611,
     "country_code": "BR",
     "last_user_post": "2025-09-27T15:39:54",
@@ -457,11 +445,11 @@
   },
   {
     "delegator": "eii",
-    "delegated_hp": 103.372,
-    "total_account_hp": 5398.575836775953,
+    "delegated_hp": 103.375,
+    "total_account_hp": 5398.769632100638,
     "token_balance": 0,
     "country_code": "BR",
-    "last_user_post": "2026-12-21T02:44:00",
+    "last_user_post": "2026-12-21T08:08:27",
     "next_withdrawal": "1969-12-31T23:59:59",
     "timestamp": "2025-10-24T10:50:09.000Z",
     "in_curation_trail": false,
@@ -469,8 +457,8 @@
   },
   {
     "delegator": "d35tr0",
-    "delegated_hp": 76.886,
-    "total_account_hp": 172.18957606105894,
+    "delegated_hp": 76.888,
+    "total_account_hp": 172.19575723472565,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-10-31T03:20:36",
@@ -481,8 +469,8 @@
   },
   {
     "delegator": "arthursiq5",
-    "delegated_hp": 74.042,
-    "total_account_hp": 273.91979647248934,
+    "delegated_hp": 74.045,
+    "total_account_hp": 273.9296295057744,
     "token_balance": 17.808,
     "country_code": "BR",
     "last_user_post": "2026-10-06T21:24:00",
@@ -493,8 +481,8 @@
   },
   {
     "delegator": "matheusggr.leo",
-    "delegated_hp": 55.872,
-    "total_account_hp": 138.18478104473587,
+    "delegated_hp": 55.874,
+    "total_account_hp": 138.18974153159738,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2025-10-14T11:49:42",
@@ -505,8 +493,8 @@
   },
   {
     "delegator": "zombialien",
-    "delegated_hp": 53.909,
-    "total_account_hp": 330.08301005752514,
+    "delegated_hp": 53.911,
+    "total_account_hp": 330.0948592092349,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-10-25T04:06:39",
@@ -517,8 +505,8 @@
   },
   {
     "delegator": "casagrande",
-    "delegated_hp": 50.023,
-    "total_account_hp": 180.13725460781382,
+    "delegated_hp": 50.025,
+    "total_account_hp": 180.1437210831955,
     "token_balance": 5.03961038,
     "country_code": "BR_CERT",
     "last_user_post": "2026-12-17T14:34:21",
@@ -529,8 +517,8 @@
   },
   {
     "delegator": "hive-br.leo",
-    "delegated_hp": 45.419,
-    "total_account_hp": 46.52520746172006,
+    "delegated_hp": 45.421,
+    "total_account_hp": 46.526877599911806,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2023-07-15T22:43:27",
@@ -541,8 +529,8 @@
   },
   {
     "delegator": "ogepaul1986",
-    "delegated_hp": 35.234,
-    "total_account_hp": 40.40557689949304,
+    "delegated_hp": 35.235,
+    "total_account_hp": 40.407027358304966,
     "token_balance": 0,
     "country_code": "NG",
     "last_user_post": "2025-08-29T15:44:45",
@@ -553,11 +541,11 @@
   },
   {
     "delegator": "speedtuning",
-    "delegated_hp": 33.037,
-    "total_account_hp": 543.6400758087129,
+    "delegated_hp": 33.038,
+    "total_account_hp": 543.6595911231567,
     "token_balance": 0,
     "country_code": "BR",
-    "last_user_post": "2026-12-21T00:23:33",
+    "last_user_post": "2026-12-21T12:52:21",
     "next_withdrawal": "1969-12-31T23:59:59",
     "timestamp": "2023-09-14T22:47:57.000Z",
     "in_curation_trail": false,
@@ -566,7 +554,7 @@
   {
     "delegator": "portugalzin",
     "delegated_hp": 20.543,
-    "total_account_hp": 24.593743672796442,
+    "total_account_hp": 24.594626526475707,
     "token_balance": 0,
     "country_code": "PT_CERT",
     "last_user_post": "2024-09-13T18:55:39",
@@ -577,8 +565,8 @@
   },
   {
     "delegator": "v-36",
-    "delegated_hp": 20.535,
-    "total_account_hp": 154.2111824757296,
+    "delegated_hp": 20.536,
+    "total_account_hp": 154.2167182701838,
     "token_balance": 1.231,
     "country_code": "BR",
     "last_user_post": "2026-09-06T23:01:06",
@@ -589,8 +577,8 @@
   },
   {
     "delegator": "name0",
-    "delegated_hp": 15.386,
-    "total_account_hp": 26115.596884668434,
+    "delegated_hp": 15.387,
+    "total_account_hp": 26116.534369058878,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-07-14T17:33:21",
@@ -602,7 +590,7 @@
   {
     "delegator": "lucianaabrao",
     "delegated_hp": 14.771,
-    "total_account_hp": 80.15982384248234,
+    "total_account_hp": 80.16270137899528,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-11-19T00:23:27",
@@ -614,7 +602,7 @@
   {
     "delegator": "ayummi",
     "delegated_hp": 14.38,
-    "total_account_hp": 16.39370026133125,
+    "total_account_hp": 16.39428875403025,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-07-02T03:19:39",
@@ -626,7 +614,7 @@
   {
     "delegator": "keepkeybr",
     "delegated_hp": 14.294,
-    "total_account_hp": 15.571638853028395,
+    "total_account_hp": 15.572197835785818,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2023-08-20T19:24:33",
@@ -637,8 +625,8 @@
   },
   {
     "delegator": "sieghard1990",
-    "delegated_hp": 10.614,
-    "total_account_hp": 229.66617989910515,
+    "delegated_hp": 10.615,
+    "total_account_hp": 229.67642514052983,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-12-06T11:59:33",
@@ -650,7 +638,7 @@
   {
     "delegator": "manopunkttt",
     "delegated_hp": 10.389,
-    "total_account_hp": 109.40796930570386,
+    "total_account_hp": 109.41189677724,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-11-28T13:44:18",
@@ -661,8 +649,8 @@
   },
   {
     "delegator": "emviagem",
-    "delegated_hp": 9.78,
-    "total_account_hp": 10.423639226669525,
+    "delegated_hp": 9.781,
+    "total_account_hp": 10.424013409159391,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-08-05T00:43:51",
@@ -685,7 +673,7 @@
   {
     "delegator": "aiuna",
     "delegated_hp": 0,
-    "total_account_hp": 11.869399650209012,
+    "total_account_hp": 11.869825731869911,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2025-06-25T23:55:15",
@@ -696,10 +684,10 @@
   {
     "delegator": "biologistbrito",
     "delegated_hp": 0,
-    "total_account_hp": 16941.18171400139,
+    "total_account_hp": 16984.058018863732,
     "token_balance": 0,
     "country_code": "PT_CERT",
-    "last_user_post": "2026-12-18T11:36:33",
+    "last_user_post": "2026-12-21T13:41:09",
     "next_withdrawal": "1969-12-31T23:59:59",
     "in_curation_trail": false,
     "last_vote_date": null
@@ -707,7 +695,7 @@
   {
     "delegator": "boeltermc",
     "delegated_hp": 0,
-    "total_account_hp": 173.90955643158804,
+    "total_account_hp": 173.9208013639828,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2026-06-16T00:47:45",
@@ -718,7 +706,7 @@
   {
     "delegator": "bralph",
     "delegated_hp": 0,
-    "total_account_hp": 5.390802631198947,
+    "total_account_hp": 5.390996147485059,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2023-11-20T05:46:15",
@@ -729,7 +717,7 @@
   {
     "delegator": "brazilians",
     "delegated_hp": 0,
-    "total_account_hp": 5525.782110847522,
+    "total_account_hp": 5526.123529700504,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2026-04-05T17:59:09",
@@ -740,7 +728,7 @@
   {
     "delegator": "coyote.sports",
     "delegated_hp": 0,
-    "total_account_hp": 9.243380691159219,
+    "total_account_hp": 9.243712505329546,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2021-03-11T04:55:12",
@@ -751,7 +739,7 @@
   {
     "delegator": "discernente",
     "delegated_hp": 0,
-    "total_account_hp": 420.7695397548909,
+    "total_account_hp": 420.78464432543683,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2026-03-05T22:24:00",
@@ -762,7 +750,7 @@
   {
     "delegator": "dstampede",
     "delegated_hp": 0,
-    "total_account_hp": 31.186718903001587,
+    "total_account_hp": 31.187838427946385,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2026-03-20T12:33:24",
@@ -773,7 +761,7 @@
   {
     "delegator": "edufecchio",
     "delegated_hp": 0,
-    "total_account_hp": 3.2579703935782813,
+    "total_account_hp": 3.258087346539456,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2017-11-22T19:22:24",
@@ -782,9 +770,20 @@
     "last_vote_date": null
   },
   {
+    "delegator": "elderdark",
+    "delegated_hp": 0,
+    "total_account_hp": 16014.234510111863,
+    "token_balance": 130.47239327,
+    "country_code": "BR_CERT",
+    "last_user_post": "2026-12-21T01:08:09",
+    "next_withdrawal": "1969-12-31T23:59:59",
+    "in_curation_trail": true,
+    "last_vote_date": "2026-12-20T23:48:03Z"
+  },
+  {
     "delegator": "eujotave",
     "delegated_hp": 0,
-    "total_account_hp": 0.0004295707351220812,
+    "total_account_hp": 0.000429586155633454,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2024-11-09T02:47:54",
@@ -795,10 +794,10 @@
   {
     "delegator": "fernandosoder",
     "delegated_hp": 0,
-    "total_account_hp": 1417.19163987923,
+    "total_account_hp": 1420.924588896612,
     "token_balance": 0,
     "country_code": "BR_CERT",
-    "last_user_post": "2026-12-20T20:25:54",
+    "last_user_post": "2026-12-21T12:00:27",
     "next_withdrawal": "1969-12-31T23:59:59",
     "in_curation_trail": false,
     "last_vote_date": null
@@ -817,7 +816,7 @@
   {
     "delegator": "geovanna-gg",
     "delegated_hp": 0,
-    "total_account_hp": 540.633125965539,
+    "total_account_hp": 540.6575353587847,
     "token_balance": 10,
     "country_code": "BR_CERT",
     "last_user_post": "2026-08-04T16:15:54",
@@ -828,7 +827,7 @@
   {
     "delegator": "heutorybr",
     "delegated_hp": 0,
-    "total_account_hp": 101.65416188458863,
+    "total_account_hp": 101.65781101389673,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2023-05-16T10:29:54",
@@ -839,7 +838,7 @@
   {
     "delegator": "hive-br",
     "delegated_hp": 0,
-    "total_account_hp": 17165.35900974127,
+    "total_account_hp": 17165.97520305284,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2026-08-31T14:44:57",
@@ -850,10 +849,10 @@
   {
     "delegator": "hive-br.voter",
     "delegated_hp": 0,
-    "total_account_hp": 34483.25356393107,
+    "total_account_hp": 33436.567123734,
     "token_balance": 0,
     "country_code": "BR_CERT",
-    "last_user_post": "2026-12-21T01:51:15",
+    "last_user_post": "2026-12-21T12:28:36",
     "next_withdrawal": "2026-12-22T00:33:30",
     "in_curation_trail": false,
     "last_vote_date": null
@@ -861,7 +860,7 @@
   {
     "delegator": "hivebr.spt",
     "delegated_hp": 0,
-    "total_account_hp": 28.915934981334956,
+    "total_account_hp": 28.91697299083555,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2022-06-07T13:24:00",
@@ -872,7 +871,7 @@
   {
     "delegator": "hranhuk",
     "delegated_hp": 0,
-    "total_account_hp": 214.52156857033657,
+    "total_account_hp": 214.52926935630126,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2026-04-23T19:53:39",
@@ -883,7 +882,7 @@
   {
     "delegator": "jarmeson",
     "delegated_hp": 0,
-    "total_account_hp": 5.138161509370901,
+    "total_account_hp": 5.138345956474748,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2025-08-02T23:37:30",
@@ -894,7 +893,7 @@
   {
     "delegator": "jeffparajiujitsu",
     "delegated_hp": 0,
-    "total_account_hp": 8.338424335843841,
+    "total_account_hp": 8.338723664352022,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2022-07-17T22:43:48",
@@ -905,7 +904,7 @@
   {
     "delegator": "jkatrina",
     "delegated_hp": 0,
-    "total_account_hp": 0.3121319197330845,
+    "total_account_hp": 0.3121431244857004,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2024-10-16T19:30:48",
@@ -916,7 +915,7 @@
   {
     "delegator": "josiva",
     "delegated_hp": 0,
-    "total_account_hp": 13.648813059540158,
+    "total_account_hp": 13.649303017676973,
     "token_balance": 90.222,
     "country_code": "BR_CERT",
     "last_user_post": "2026-01-31T14:05:42",
@@ -927,7 +926,7 @@
   {
     "delegator": "jsantana",
     "delegated_hp": 0,
-    "total_account_hp": 27.124083848586483,
+    "total_account_hp": 27.12505753512811,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2026-09-08T14:26:24",
@@ -938,7 +937,7 @@
   {
     "delegator": "lipe100dedos",
     "delegated_hp": 0,
-    "total_account_hp": 5.231100288941562,
+    "total_account_hp": 5.2312880723143635,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2025-03-18T01:44:00",
@@ -949,7 +948,7 @@
   {
     "delegator": "luizeba",
     "delegated_hp": 0,
-    "total_account_hp": 12.474453780195594,
+    "total_account_hp": 12.474901581781362,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2025-08-15T18:09:54",
@@ -960,7 +959,7 @@
   {
     "delegator": "luminipro",
     "delegated_hp": 0,
-    "total_account_hp": 0.09483497233775946,
+    "total_account_hp": 0.09483837667527575,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2025-03-14T03:51:24",
@@ -971,7 +970,7 @@
   {
     "delegator": "marcosalomao95",
     "delegated_hp": 0,
-    "total_account_hp": 1027.2998661710897,
+    "total_account_hp": 1027.3367436582516,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2026-04-13T23:35:09",
@@ -982,7 +981,7 @@
   {
     "delegator": "mathfb",
     "delegated_hp": 0,
-    "total_account_hp": 6.550988682584063,
+    "total_account_hp": 6.551223846637905,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2023-06-22T15:00:27",
@@ -993,7 +992,7 @@
   {
     "delegator": "perfilbrasil",
     "delegated_hp": 0,
-    "total_account_hp": 3666.553285917541,
+    "total_account_hp": 3705.1157573222836,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2026-12-21T03:00:09",
@@ -1004,7 +1003,7 @@
   {
     "delegator": "pirulito.zoado",
     "delegated_hp": 0,
-    "total_account_hp": 5.926034464082354,
+    "total_account_hp": 5.926247193848089,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2024-09-03T13:01:39",
@@ -1015,7 +1014,7 @@
   {
     "delegator": "pixbee",
     "delegated_hp": 0,
-    "total_account_hp": 56.98573792408263,
+    "total_account_hp": 56.98778356906702,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2026-03-01T20:24:54",
@@ -1026,7 +1025,7 @@
   {
     "delegator": "raigremon",
     "delegated_hp": 0,
-    "total_account_hp": 17.865165386772745,
+    "total_account_hp": 17.86580670137707,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "1970-01-01T00:00:00",
@@ -1037,7 +1036,7 @@
   {
     "delegator": "sintropia",
     "delegated_hp": 0,
-    "total_account_hp": 16.35576478120481,
+    "total_account_hp": 16.356351912115276,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2025-07-08T17:04:00",
@@ -1048,7 +1047,7 @@
   {
     "delegator": "sousafrc",
     "delegated_hp": 0,
-    "total_account_hp": 96.84887595409526,
+    "total_account_hp": 96.85235258569742,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2024-06-23T13:14:42",
@@ -1059,7 +1058,7 @@
   {
     "delegator": "tekabybrazil",
     "delegated_hp": 0,
-    "total_account_hp": 182.50327826546223,
+    "total_account_hp": 182.5098296751556,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-12-01T19:36:18",
@@ -1070,7 +1069,7 @@
   {
     "delegator": "tokenizedsociety",
     "delegated_hp": 0,
-    "total_account_hp": 22130.504077849713,
+    "total_account_hp": 22131.29850740908,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2026-12-16T14:45:00",
@@ -1081,7 +1080,7 @@
   {
     "delegator": "vaipraonde",
     "delegated_hp": 0,
-    "total_account_hp": 4584.408417240959,
+    "total_account_hp": 4584.572985998456,
     "token_balance": 65.82056277,
     "country_code": "BR_CERT",
     "last_user_post": "2026-11-29T08:30:27",
@@ -1092,7 +1091,7 @@
   {
     "delegator": "vempromundo",
     "delegated_hp": 0,
-    "total_account_hp": 9422.647106170481,
+    "total_account_hp": 9422.985355555233,
     "token_balance": 200,
     "country_code": "BR_CERT",
     "last_user_post": "2026-06-20T17:28:15",
@@ -1103,7 +1102,7 @@
   {
     "delegator": "wlffreitas",
     "delegated_hp": 0,
-    "total_account_hp": 3.6863644435736638,
+    "total_account_hp": 3.686496774806167,
     "token_balance": 0,
     "country_code": "BR_CERT",
     "last_user_post": "2025-03-27T03:40:27",
@@ -1114,7 +1113,7 @@
   {
     "delegator": "xlety",
     "delegated_hp": 0,
-    "total_account_hp": 12.86297654592413,
+    "total_account_hp": 12.86343829450218,
     "token_balance": 38.57847729,
     "country_code": "BR_CERT",
     "last_user_post": "2025-11-25T21:47:12",
@@ -1125,7 +1124,7 @@
   {
     "delegator": "zallin",
     "delegated_hp": 0,
-    "total_account_hp": 95.45114533348956,
+    "total_account_hp": 95.45457179007009,
     "token_balance": 60.546,
     "country_code": "BR_CERT",
     "last_user_post": "2025-07-11T13:09:12",
@@ -1136,7 +1135,7 @@
   {
     "delegator": "elisangelapa",
     "delegated_hp": 0,
-    "total_account_hp": 0.3629752690590756,
+    "total_account_hp": 0.3629882989603397,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-05-17T01:38:51",
@@ -1158,7 +1157,7 @@
   {
     "delegator": "aiyumi",
     "delegated_hp": 0,
-    "total_account_hp": 1997.0978719768768,
+    "total_account_hp": 1997.1695627787158,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-01-27T20:53:30",
@@ -1169,7 +1168,7 @@
   {
     "delegator": "ale-rio",
     "delegated_hp": 0,
-    "total_account_hp": 7.481078351952153,
+    "total_account_hp": 7.481346903891042,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-05-15T00:59:48",
@@ -1180,7 +1179,7 @@
   {
     "delegator": "alexandrefeliz",
     "delegated_hp": 0,
-    "total_account_hp": 239.31625813363218,
+    "total_account_hp": 239.3248489867293,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-07-07T01:50:24",
@@ -1191,7 +1190,7 @@
   {
     "delegator": "alina97",
     "delegated_hp": 0,
-    "total_account_hp": 579.1094068774516,
+    "total_account_hp": 579.1301954518696,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-10-15T16:02:33",
@@ -1202,7 +1201,7 @@
   {
     "delegator": "alinequeiroz",
     "delegated_hp": 0,
-    "total_account_hp": 23.383489336771543,
+    "total_account_hp": 23.384328745357305,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-12-17T23:12:03",
@@ -1213,7 +1212,7 @@
   {
     "delegator": "alucardy",
     "delegated_hp": 0,
-    "total_account_hp": 5.215608104437879,
+    "total_account_hp": 5.215795331680135,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-02-27T14:40:15",
@@ -1235,7 +1234,7 @@
   {
     "delegator": "anacvv05",
     "delegated_hp": 0,
-    "total_account_hp": 533.2240310618123,
+    "total_account_hp": 533.243172466389,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-05-22T11:01:00",
@@ -1246,7 +1245,7 @@
   {
     "delegator": "anafenalli",
     "delegated_hp": 0,
-    "total_account_hp": 0.23390334843635213,
+    "total_account_hp": 0.23391174497957493,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-05-01T02:14:36",
@@ -1257,7 +1256,7 @@
   {
     "delegator": "anazn",
     "delegated_hp": 0,
-    "total_account_hp": 7.605500204847896,
+    "total_account_hp": 7.605773223219066,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-11-14T20:46:42",
@@ -1268,7 +1267,7 @@
   {
     "delegator": "aphiel",
     "delegated_hp": 0,
-    "total_account_hp": 1.6676407236501163,
+    "total_account_hp": 1.667700587767111,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2023-03-22T16:15:36",
@@ -1279,7 +1278,7 @@
   {
     "delegator": "avedorada",
     "delegated_hp": 0,
-    "total_account_hp": 0.8956105229506692,
+    "total_account_hp": 0.8956426731208871,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-10-16T19:07:24",
@@ -1290,7 +1289,7 @@
   {
     "delegator": "avel692",
     "delegated_hp": 0,
-    "total_account_hp": 194.14191384413047,
+    "total_account_hp": 194.17289260019484,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2020-02-29T19:02:57",
@@ -1301,7 +1300,7 @@
   {
     "delegator": "badge-182654",
     "delegated_hp": 0,
-    "total_account_hp": 2.245302904096495,
+    "total_account_hp": 2.2453835048361106,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "1970-01-01T00:00:00",
@@ -1312,7 +1311,7 @@
   {
     "delegator": "barizon",
     "delegated_hp": 0,
-    "total_account_hp": 67.95080684288735,
+    "total_account_hp": 67.95624731890719,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-11-22T14:38:36",
@@ -1323,18 +1322,18 @@
   {
     "delegator": "bastter",
     "delegated_hp": 0,
-    "total_account_hp": 103.51796487270632,
+    "total_account_hp": 95.77062318448823,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2021-02-21T00:08:51",
-    "next_withdrawal": "2026-12-21T13:21:30",
+    "next_withdrawal": "2026-12-28T13:21:30",
     "in_curation_trail": false,
     "last_vote_date": null
   },
   {
     "delegator": "bergmannadv",
     "delegated_hp": 0,
-    "total_account_hp": 6.715143628298689,
+    "total_account_hp": 6.715384685103131,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-09-25T00:01:03",
@@ -1345,7 +1344,7 @@
   {
     "delegator": "bernardonassar",
     "delegated_hp": 0,
-    "total_account_hp": 112.69131615011062,
+    "total_account_hp": 112.69536148555883,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-05-29T23:24:06",
@@ -1356,7 +1355,7 @@
   {
     "delegator": "boba1961",
     "delegated_hp": 0,
-    "total_account_hp": 1.113891176666436,
+    "total_account_hp": 1.1139311625643415,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-03-07T12:18:33",
@@ -1367,7 +1366,7 @@
   {
     "delegator": "bodhi.rio",
     "delegated_hp": 0,
-    "total_account_hp": 53.9819680799054,
+    "total_account_hp": 53.983905897090416,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-05-24T01:48:51",
@@ -1389,7 +1388,7 @@
   {
     "delegator": "brancarosamel",
     "delegated_hp": 0,
-    "total_account_hp": 17.663640418432568,
+    "total_account_hp": 17.66427449879626,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-11-28T00:46:33",
@@ -1400,7 +1399,7 @@
   {
     "delegator": "caaio",
     "delegated_hp": 0,
-    "total_account_hp": 29.90636813221238,
+    "total_account_hp": 29.907441695777575,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2021-10-31T18:11:00",
@@ -1411,7 +1410,7 @@
   {
     "delegator": "canellov",
     "delegated_hp": 0,
-    "total_account_hp": 21.049356932128106,
+    "total_account_hp": 21.050112551218103,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-09-05T17:31:45",
@@ -1422,7 +1421,7 @@
   {
     "delegator": "capuah-iruet",
     "delegated_hp": 0,
-    "total_account_hp": 0.14465950007143913,
+    "total_account_hp": 0.14466469298446522,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-11-02T04:37:51",
@@ -1433,7 +1432,7 @@
   {
     "delegator": "carlosro",
     "delegated_hp": 0,
-    "total_account_hp": 86.93447825427936,
+    "total_account_hp": 86.93759898388453,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-02-29T09:49:21",
@@ -1444,7 +1443,7 @@
   {
     "delegator": "carolramos",
     "delegated_hp": 0,
-    "total_account_hp": 175.13883121593955,
+    "total_account_hp": 175.1451182604651,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-11-23T17:52:27",
@@ -1455,7 +1454,7 @@
   {
     "delegator": "christiantatsch",
     "delegated_hp": 0,
-    "total_account_hp": 152.22496614616713,
+    "total_account_hp": 152.23043064043958,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-05-28T20:38:12",
@@ -1466,7 +1465,7 @@
   {
     "delegator": "claytonlins",
     "delegated_hp": 0,
-    "total_account_hp": 9.410280425140753,
+    "total_account_hp": 9.410618230592691,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-11-04T01:35:42",
@@ -1477,7 +1476,7 @@
   {
     "delegator": "cleateles1",
     "delegated_hp": 0,
-    "total_account_hp": 7.555553261131428,
+    "total_account_hp": 7.555824486532662,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-01-01T12:55:42",
@@ -1488,7 +1487,7 @@
   {
     "delegator": "coiotes",
     "delegated_hp": 0,
-    "total_account_hp": 106.2503207101465,
+    "total_account_hp": 106.25413483002228,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-01-03T01:28:57",
@@ -1499,7 +1498,7 @@
   {
     "delegator": "cril692003",
     "delegated_hp": 0,
-    "total_account_hp": 9.407287801249687,
+    "total_account_hp": 9.407625499273937,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-11-29T23:07:39",
@@ -1510,7 +1509,7 @@
   {
     "delegator": "crisciacm",
     "delegated_hp": 0,
-    "total_account_hp": 1050.6002240984526,
+    "total_account_hp": 1050.6379380099913,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-05-15T20:55:27",
@@ -1521,7 +1520,7 @@
   {
     "delegator": "cryptoshaman007",
     "delegated_hp": 0,
-    "total_account_hp": 5.359896832893984,
+    "total_account_hp": 5.360089239739494,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-05-31T01:14:36",
@@ -1532,7 +1531,7 @@
   {
     "delegator": "david0808",
     "delegated_hp": 0,
-    "total_account_hp": 10.806323241179877,
+    "total_account_hp": 10.806711161065508,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-09-04T19:31:18",
@@ -1543,7 +1542,7 @@
   {
     "delegator": "deividluchi",
     "delegated_hp": 0,
-    "total_account_hp": 161.54141445423977,
+    "total_account_hp": 161.54721338562663,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2018-08-10T16:21:06",
@@ -1554,7 +1553,7 @@
   {
     "delegator": "diegoguerra",
     "delegated_hp": 0,
-    "total_account_hp": 185.33737774779232,
+    "total_account_hp": 185.3440308945449,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2023-12-05T17:09:54",
@@ -1576,7 +1575,7 @@
   {
     "delegator": "disruptivas",
     "delegated_hp": 0,
-    "total_account_hp": 184.6718430712204,
+    "total_account_hp": 184.67847232694822,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2018-10-18T21:49:45",
@@ -1587,7 +1586,7 @@
   {
     "delegator": "doblershiva",
     "delegated_hp": 0,
-    "total_account_hp": 223.52600139174652,
+    "total_account_hp": 223.5500318558886,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-08-01T18:00:03",
@@ -1598,7 +1597,7 @@
   {
     "delegator": "dolandoteiro",
     "delegated_hp": 0,
-    "total_account_hp": 6.394847665044136,
+    "total_account_hp": 6.395077224027289,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-09-21T03:06:18",
@@ -1609,7 +1608,7 @@
   {
     "delegator": "donamona",
     "delegated_hp": 0,
-    "total_account_hp": 15.277497111084294,
+    "total_account_hp": 15.278045534891337,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-06-18T23:51:30",
@@ -1620,7 +1619,7 @@
   {
     "delegator": "dudutaulois",
     "delegated_hp": 0,
-    "total_account_hp": 2426.123807029062,
+    "total_account_hp": 2426.239910373408,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2023-02-14T16:54:42",
@@ -1631,7 +1630,7 @@
   {
     "delegator": "dunatos",
     "delegated_hp": 0,
-    "total_account_hp": 25.78566532447005,
+    "total_account_hp": 25.786590965145454,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2020-08-26T20:20:54",
@@ -1642,7 +1641,7 @@
   {
     "delegator": "edvamfilho",
     "delegated_hp": 0,
-    "total_account_hp": 2.15274614859713,
+    "total_account_hp": 2.152823426781497,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-02-26T12:38:03",
@@ -1653,7 +1652,7 @@
   {
     "delegator": "ehvinho",
     "delegated_hp": 0,
-    "total_account_hp": 30.53122402031855,
+    "total_account_hp": 30.53232001464204,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-12-13T23:55:48",
@@ -1664,7 +1663,7 @@
   {
     "delegator": "eijibr",
     "delegated_hp": 0,
-    "total_account_hp": 0.0015832853828168375,
+    "total_account_hp": 0.001583342218788788,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-02-01T01:59:18",
@@ -1675,7 +1674,7 @@
   {
     "delegator": "elcoachjesus",
     "delegated_hp": 0,
-    "total_account_hp": 26.098154575697833,
+    "total_account_hp": 26.09909143395316,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-11-11T00:50:36",
@@ -1686,7 +1685,7 @@
   {
     "delegator": "emanueledornelas",
     "delegated_hp": 0,
-    "total_account_hp": 307.47157306467443,
+    "total_account_hp": 307.48261052254014,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-05-26T22:58:03",
@@ -1697,7 +1696,7 @@
   {
     "delegator": "endrius",
     "delegated_hp": 0,
-    "total_account_hp": 6.894662609926654,
+    "total_account_hp": 6.89491011101203,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2023-01-04T21:32:42",
@@ -1708,7 +1707,7 @@
   {
     "delegator": "ericpso",
     "delegated_hp": 0,
-    "total_account_hp": 209.04168635522873,
+    "total_account_hp": 209.04919042717376,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-08-31T23:54:36",
@@ -1719,7 +1718,7 @@
   {
     "delegator": "escadas",
     "delegated_hp": 0,
-    "total_account_hp": 36.8316609747935,
+    "total_account_hp": 36.83298313899257,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2023-09-07T02:47:03",
@@ -1730,7 +1729,7 @@
   {
     "delegator": "estourefugiado",
     "delegated_hp": 0,
-    "total_account_hp": 29.856020174418987,
+    "total_account_hp": 29.857091930618854,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2018-06-26T21:46:27",
@@ -1741,7 +1740,7 @@
   {
     "delegator": "f0rtunate",
     "delegated_hp": 0,
-    "total_account_hp": 3.2609643641096104,
+    "total_account_hp": 3.261081424546813,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-02-17T10:44:54",
@@ -1752,7 +1751,7 @@
   {
     "delegator": "fabiocola",
     "delegated_hp": 0,
-    "total_account_hp": 37.0010320301979,
+    "total_account_hp": 37.0023602743928,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2020-03-01T00:33:57",
@@ -1774,7 +1773,7 @@
   {
     "delegator": "felipefortes",
     "delegated_hp": 0,
-    "total_account_hp": 19.79235693230457,
+    "total_account_hp": 19.793067428249046,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2019-04-30T20:28:57",
@@ -1785,7 +1784,7 @@
   {
     "delegator": "feliperochatv",
     "delegated_hp": 0,
-    "total_account_hp": 128.2136005442188,
+    "total_account_hp": 128.21820309072325,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-02-13T01:20:30",
@@ -1796,7 +1795,7 @@
   {
     "delegator": "fireguardian",
     "delegated_hp": 0,
-    "total_account_hp": 112.22310814004666,
+    "total_account_hp": 112.2271366680023,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2023-04-11T20:35:33",
@@ -1807,7 +1806,7 @@
   {
     "delegator": "fireguardian.spt",
     "delegated_hp": 0,
-    "total_account_hp": 0.420532465506666,
+    "total_account_hp": 0.42054756156684137,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2021-06-15T16:55:33",
@@ -1818,7 +1817,7 @@
   {
     "delegator": "floressenciarte",
     "delegated_hp": 0,
-    "total_account_hp": 6.403750175549276,
+    "total_account_hp": 6.403980054110215,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-10-07T21:03:30",
@@ -1829,7 +1828,7 @@
   {
     "delegator": "fmajuniorphoto",
     "delegated_hp": 0,
-    "total_account_hp": 633.1536320916506,
+    "total_account_hp": 633.1763607181284,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-04-17T11:01:54",
@@ -1840,7 +1839,7 @@
   {
     "delegator": "frankrey11",
     "delegated_hp": 0,
-    "total_account_hp": 169.53793312030268,
+    "total_account_hp": 169.5440191066422,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-08-19T07:22:00",
@@ -1851,7 +1850,7 @@
   {
     "delegator": "fredsilva007",
     "delegated_hp": 0,
-    "total_account_hp": 156.37922547277793,
+    "total_account_hp": 156.38483909453498,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2021-05-13T15:40:57",
@@ -1862,7 +1861,7 @@
   {
     "delegator": "g4tzbr",
     "delegated_hp": 0,
-    "total_account_hp": 42.785332093351904,
+    "total_account_hp": 42.78686797940324,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-10-01T20:04:39",
@@ -1873,7 +1872,7 @@
   {
     "delegator": "gabrielmilego",
     "delegated_hp": 0,
-    "total_account_hp": 0.0006357487435597086,
+    "total_account_hp": 0.0006357715653441757,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "1970-01-01T00:00:00",
@@ -1884,7 +1883,7 @@
   {
     "delegator": "game3x3",
     "delegated_hp": 0,
-    "total_account_hp": 67.55158348213652,
+    "total_account_hp": 67.55400841446121,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-05-19T14:07:03",
@@ -1895,7 +1894,7 @@
   {
     "delegator": "greengineer",
     "delegated_hp": 0,
-    "total_account_hp": 64.04020047702346,
+    "total_account_hp": 64.04249935951017,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-10-28T09:23:45",
@@ -1906,7 +1905,7 @@
   {
     "delegator": "gtpacheko17",
     "delegated_hp": 0,
-    "total_account_hp": 260.8071353840995,
+    "total_account_hp": 260.816497705758,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-06-25T17:30:18",
@@ -1917,7 +1916,7 @@
   {
     "delegator": "handrehermann",
     "delegated_hp": 0,
-    "total_account_hp": 108.0312466036216,
+    "total_account_hp": 108.03512465426768,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-06-19T16:15:24",
@@ -1928,7 +1927,7 @@
   {
     "delegator": "hevelyn.jeeh",
     "delegated_hp": 0,
-    "total_account_hp": 5.316650000192964,
+    "total_account_hp": 5.316840854585711,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-06-03T18:38:03",
@@ -1939,7 +1938,7 @@
   {
     "delegator": "ismaelrd04",
     "delegated_hp": 0,
-    "total_account_hp": 29.93324113840788,
+    "total_account_hp": 29.93431566664656,
     "token_balance": 0,
     "country_code": "VE",
     "last_user_post": "2026-12-19T11:05:54",
@@ -1950,7 +1949,7 @@
   {
     "delegator": "iuriomagico",
     "delegated_hp": 0,
-    "total_account_hp": 145.93420366372874,
+    "total_account_hp": 145.93944233541487,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-07-17T09:00:51",
@@ -1961,7 +1960,7 @@
   {
     "delegator": "j377e",
     "delegated_hp": 0,
-    "total_account_hp": 19.373875247234245,
+    "total_account_hp": 19.37457072073642,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-01-10T17:04:54",
@@ -1972,7 +1971,7 @@
   {
     "delegator": "jacalf",
     "delegated_hp": 0,
-    "total_account_hp": 32.31020400234211,
+    "total_account_hp": 32.31136385758256,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2018-03-09T13:11:21",
@@ -1994,7 +1993,7 @@
   {
     "delegator": "jklio123",
     "delegated_hp": 0,
-    "total_account_hp": 1360.2720263098768,
+    "total_account_hp": 1360.3809079868754,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-04-07T17:53:24",
@@ -2005,7 +2004,7 @@
   {
     "delegator": "joaophelip",
     "delegated_hp": 0,
-    "total_account_hp": 57.86176048057088,
+    "total_account_hp": 57.86383757256665,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-07-18T18:49:03",
@@ -2016,7 +2015,7 @@
   {
     "delegator": "joaoprobst",
     "delegated_hp": 0,
-    "total_account_hp": 50.304924380638134,
+    "total_account_hp": 50.306730201181985,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2018-12-13T17:38:57",
@@ -2027,7 +2026,7 @@
   {
     "delegator": "jontv",
     "delegated_hp": 0,
-    "total_account_hp": 132.53228963503466,
+    "total_account_hp": 132.5370472116396,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-08-23T08:11:06",
@@ -2038,7 +2037,7 @@
   {
     "delegator": "jose.music",
     "delegated_hp": 0,
-    "total_account_hp": 16.104916381111817,
+    "total_account_hp": 16.105494507194226,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-02-27T19:38:33",
@@ -2049,7 +2048,7 @@
   {
     "delegator": "jsaez",
     "delegated_hp": 0,
-    "total_account_hp": 83.88368424582825,
+    "total_account_hp": 83.88669545958456,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-05-29T19:11:57",
@@ -2060,7 +2059,7 @@
   {
     "delegator": "jucabala",
     "delegated_hp": 0,
-    "total_account_hp": 232.27509512446693,
+    "total_account_hp": 232.2934372070525,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-12-06T15:43:03",
@@ -2071,7 +2070,7 @@
   {
     "delegator": "juliasantos",
     "delegated_hp": 0,
-    "total_account_hp": 8.383171415283137,
+    "total_account_hp": 8.383472350099174,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-08-08T13:10:24",
@@ -2082,7 +2081,7 @@
   {
     "delegator": "jullyette",
     "delegated_hp": 0,
-    "total_account_hp": 5.261216427908425,
+    "total_account_hp": 5.261405292375039,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-01-10T19:19:24",
@@ -2093,7 +2092,7 @@
   {
     "delegator": "kat.eli",
     "delegated_hp": 0,
-    "total_account_hp": 141.91861629974332,
+    "total_account_hp": 141.92371082192034,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-09-05T13:59:39",
@@ -2104,7 +2103,7 @@
   {
     "delegator": "kaveira",
     "delegated_hp": 0,
-    "total_account_hp": 57.427259484559826,
+    "total_account_hp": 57.429320979060236,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-02-06T22:57:51",
@@ -2115,7 +2114,7 @@
   {
     "delegator": "kelday666",
     "delegated_hp": 0,
-    "total_account_hp": 332.54889028277444,
+    "total_account_hp": 332.56082795339614,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2023-11-04T16:43:36",
@@ -2126,7 +2125,7 @@
   {
     "delegator": "kevbest",
     "delegated_hp": 0,
-    "total_account_hp": 4.577935500035199,
+    "total_account_hp": 4.578099836431212,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-12-18T01:17:21",
@@ -2137,7 +2136,7 @@
   {
     "delegator": "kingforceblack",
     "delegated_hp": 0,
-    "total_account_hp": 1.1243026607895557,
+    "total_account_hp": 1.1243430204336138,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-12-08T17:42:57",
@@ -2148,7 +2147,7 @@
   {
     "delegator": "kojiri",
     "delegated_hp": 0,
-    "total_account_hp": 625.821338756697,
+    "total_account_hp": 625.8438041722447,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-06-13T13:11:27",
@@ -2159,7 +2158,7 @@
   {
     "delegator": "laribf",
     "delegated_hp": 0,
-    "total_account_hp": 2.1468724873570757,
+    "total_account_hp": 2.146949554691744,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-07-31T21:22:45",
@@ -2170,7 +2169,7 @@
   {
     "delegator": "laurasoares",
     "delegated_hp": 0,
-    "total_account_hp": 30.5647755362182,
+    "total_account_hp": 30.56787355252066,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2019-05-29T20:38:18",
@@ -2192,7 +2191,7 @@
   {
     "delegator": "lesulzbacher",
     "delegated_hp": 0,
-    "total_account_hp": 0.0005408481506683704,
+    "total_account_hp": 0.000540867565759708,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-05-05T16:52:36",
@@ -2203,7 +2202,7 @@
   {
     "delegator": "liquideity",
     "delegated_hp": 0,
-    "total_account_hp": 1.8973662120281791,
+    "total_account_hp": 1.8974343227137052,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-03-17T22:44:33",
@@ -2214,7 +2213,7 @@
   {
     "delegator": "litekoiner",
     "delegated_hp": 0,
-    "total_account_hp": 6.2050296312398645,
+    "total_account_hp": 6.205252376231955,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-03-29T01:18:15",
@@ -2225,7 +2224,7 @@
   {
     "delegator": "luanaecard",
     "delegated_hp": 0,
-    "total_account_hp": 0.119981680204697,
+    "total_account_hp": 0.11998598724591943,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-12-14T14:26:33",
@@ -2236,7 +2235,7 @@
   {
     "delegator": "ludgero",
     "delegated_hp": 0,
-    "total_account_hp": 0.33290960282010656,
+    "total_account_hp": 0.3329215534394032,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-11-06T19:03:24",
@@ -2247,7 +2246,7 @@
   {
     "delegator": "luidimarg",
     "delegated_hp": 0,
-    "total_account_hp": 347.30316796007986,
+    "total_account_hp": 347.315635272244,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-07-17T16:41:36",
@@ -2258,7 +2257,7 @@
   {
     "delegator": "luizhadad",
     "delegated_hp": 0,
-    "total_account_hp": 374.5025881089309,
+    "total_account_hp": 374.5160318120208,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-02-14T02:03:48",
@@ -2269,7 +2268,7 @@
   {
     "delegator": "maismau",
     "delegated_hp": 0,
-    "total_account_hp": 132.96818209403082,
+    "total_account_hp": 132.97295531808115,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-11-08T19:29:42",
@@ -2280,7 +2279,7 @@
   {
     "delegator": "marianaemilia",
     "delegated_hp": 0,
-    "total_account_hp": 284.48701422318135,
+    "total_account_hp": 284.49722659306497,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-09-02T11:59:12",
@@ -2313,7 +2312,7 @@
   {
     "delegator": "megamariano",
     "delegated_hp": 0,
-    "total_account_hp": 61.59576522514872,
+    "total_account_hp": 61.59797635854424,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-06-21T01:43:54",
@@ -2324,7 +2323,7 @@
   {
     "delegator": "meinickenutri",
     "delegated_hp": 0,
-    "total_account_hp": 0.5243875991531658,
+    "total_account_hp": 0.5244064233520122,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-04-27T05:24:51",
@@ -2335,7 +2334,7 @@
   {
     "delegator": "micloop",
     "delegated_hp": 0,
-    "total_account_hp": 140.6016209174096,
+    "total_account_hp": 140.60666816275742,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2019-07-09T11:30:09",
@@ -2357,7 +2356,7 @@
   {
     "delegator": "mrprofessor",
     "delegated_hp": 0,
-    "total_account_hp": 1.793782595976466,
+    "total_account_hp": 1.7938469882701211,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-10-05T23:31:00",
@@ -2368,7 +2367,7 @@
   {
     "delegator": "mrprofessordaily",
     "delegated_hp": 0,
-    "total_account_hp": 0.0009332317152614018,
+    "total_account_hp": 0.0009332652159380123,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-02-15T00:28:24",
@@ -2379,7 +2378,7 @@
   {
     "delegator": "naoebemumcanal",
     "delegated_hp": 0,
-    "total_account_hp": 18.01426941671746,
+    "total_account_hp": 18.014916083782282,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-07-02T22:21:09",
@@ -2390,7 +2389,7 @@
   {
     "delegator": "nascimentoab",
     "delegated_hp": 0,
-    "total_account_hp": 1025.0301257836165,
+    "total_account_hp": 1025.087930268953,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-12-20T12:00:00",
@@ -2401,7 +2400,7 @@
   {
     "delegator": "nascimentocb",
     "delegated_hp": 0,
-    "total_account_hp": 50.99754700208484,
+    "total_account_hp": 50.99937768604265,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2021-03-20T15:24:45",
@@ -2412,7 +2411,7 @@
   {
     "delegator": "nathylieth",
     "delegated_hp": 0,
-    "total_account_hp": 138.5856943420251,
+    "total_account_hp": 138.59066922066785,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-02-18T02:50:06",
@@ -2423,7 +2422,7 @@
   {
     "delegator": "nayha23",
     "delegated_hp": 0,
-    "total_account_hp": 47.97357090021563,
+    "total_account_hp": 47.97529303102012,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-02-10T02:13:09",
@@ -2434,7 +2433,7 @@
   {
     "delegator": "nichollasrdo",
     "delegated_hp": 0,
-    "total_account_hp": 16.560136673467394,
+    "total_account_hp": 16.560731140815914,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-06-21T02:57:03",
@@ -2445,7 +2444,7 @@
   {
     "delegator": "norseland",
     "delegated_hp": 0,
-    "total_account_hp": 171.20656425719255,
+    "total_account_hp": 171.21371054259748,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2023-06-07T11:04:21",
@@ -2467,7 +2466,7 @@
   {
     "delegator": "oficialversatil",
     "delegated_hp": 0,
-    "total_account_hp": 7.666462701593676,
+    "total_account_hp": 7.666737908365491,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-09-08T16:17:54",
@@ -2478,7 +2477,7 @@
   {
     "delegator": "orozcorobetson",
     "delegated_hp": 0,
-    "total_account_hp": 2.6876943447491355,
+    "total_account_hp": 2.6877908262312786,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-06-22T03:36:51",
@@ -2500,7 +2499,7 @@
   {
     "delegator": "paradaleticia",
     "delegated_hp": 0,
-    "total_account_hp": 635.9311788184841,
+    "total_account_hp": 635.9540071519192,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-08-12T17:01:33",
@@ -2511,7 +2510,7 @@
   {
     "delegator": "pataty69",
     "delegated_hp": 0,
-    "total_account_hp": 3633.855873147475,
+    "total_account_hp": 3634.5375462729903,
     "token_balance": 18.66,
     "country_code": "BR",
     "last_user_post": "2026-04-03T11:44:03",
@@ -2522,7 +2521,7 @@
   {
     "delegator": "pedagogia",
     "delegated_hp": 0,
-    "total_account_hp": 0.017915694565300563,
+    "total_account_hp": 0.017916337693775593,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-06-21T00:02:39",
@@ -2533,7 +2532,7 @@
   {
     "delegator": "pedrocanella",
     "delegated_hp": 0,
-    "total_account_hp": 29.680273014527657,
+    "total_account_hp": 29.68133846184552,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2021-04-05T11:52:57",
@@ -2544,7 +2543,7 @@
   {
     "delegator": "phgnomo",
     "delegated_hp": 0,
-    "total_account_hp": 1707.6378826413902,
+    "total_account_hp": 1707.7732124679533,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2023-01-16T18:13:18",
@@ -2566,7 +2565,7 @@
   {
     "delegator": "pythomaster",
     "delegated_hp": 0,
-    "total_account_hp": 58.992779458365455,
+    "total_account_hp": 58.99489715110422,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-03-11T20:10:09",
@@ -2577,7 +2576,7 @@
   {
     "delegator": "qyses",
     "delegated_hp": 0,
-    "total_account_hp": 123.82189336932257,
+    "total_account_hp": 123.82633826456053,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-09-07T22:59:06",
@@ -2588,7 +2587,7 @@
   {
     "delegator": "rdabrasil",
     "delegated_hp": 0,
-    "total_account_hp": 1.4697894969559184,
+    "total_account_hp": 1.469842258710387,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-02-16T21:31:00",
@@ -2599,7 +2598,7 @@
   {
     "delegator": "reas63",
     "delegated_hp": 0,
-    "total_account_hp": 0.45094606304050433,
+    "total_account_hp": 0.45096225087250746,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-05-18T00:54:51",
@@ -2610,7 +2609,7 @@
   {
     "delegator": "renatacristiane",
     "delegated_hp": 0,
-    "total_account_hp": 1.4230078236712242,
+    "total_account_hp": 1.4230589060810217,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-02-01T19:58:03",
@@ -2621,7 +2620,7 @@
   {
     "delegator": "rhommar",
     "delegated_hp": 0,
-    "total_account_hp": 42.386583904505336,
+    "total_account_hp": 42.38810547649736,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-01-31T20:49:51",
@@ -2632,7 +2631,7 @@
   {
     "delegator": "rimasx",
     "delegated_hp": 0,
-    "total_account_hp": 5.3834796652701655,
+    "total_account_hp": 5.383672918680177,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-06-21T00:17:06",
@@ -2654,7 +2653,7 @@
   {
     "delegator": "rodrigojmelo",
     "delegated_hp": 0,
-    "total_account_hp": 0.059065133803358864,
+    "total_account_hp": 0.059067254093437035,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2020-02-13T18:34:18",
@@ -2676,7 +2675,7 @@
   {
     "delegator": "rphspinheiro",
     "delegated_hp": 0,
-    "total_account_hp": 11.238363437333778,
+    "total_account_hp": 11.238766866378237,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2023-01-17T19:20:03",
@@ -2687,7 +2686,7 @@
   {
     "delegator": "sandranunes",
     "delegated_hp": 0,
-    "total_account_hp": 3.629345038428372,
+    "total_account_hp": 3.6294753228073238,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-02-07T06:21:12",
@@ -2698,7 +2697,7 @@
   {
     "delegator": "santana37",
     "delegated_hp": 0,
-    "total_account_hp": 5.043535609817537,
+    "total_account_hp": 5.043716660089055,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-12-20T23:50:00",
@@ -2709,7 +2708,7 @@
   {
     "delegator": "santinhos",
     "delegated_hp": 0,
-    "total_account_hp": 56.58658310369182,
+    "total_account_hp": 56.58861442001985,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2018-02-26T20:56:00",
@@ -2731,7 +2730,7 @@
   {
     "delegator": "selhomarlopes",
     "delegated_hp": 0,
-    "total_account_hp": 24.36031941979337,
+    "total_account_hp": 24.36119389412773,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-12-15T13:46:09",
@@ -2742,7 +2741,7 @@
   {
     "delegator": "silviamaria",
     "delegated_hp": 0,
-    "total_account_hp": 535.3472315613233,
+    "total_account_hp": 535.3664491834695,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-03-25T11:21:48",
@@ -2753,7 +2752,7 @@
   {
     "delegator": "sistemabusiness",
     "delegated_hp": 0,
-    "total_account_hp": 90.3092583563431,
+    "total_account_hp": 90.31250023208484,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-12-18T15:01:54",
@@ -2764,7 +2763,7 @@
   {
     "delegator": "skaters",
     "delegated_hp": 0,
-    "total_account_hp": 804.4102563064652,
+    "total_account_hp": 804.4391326159798,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-10-14T19:05:36",
@@ -2775,7 +2774,7 @@
   {
     "delegator": "sktbr",
     "delegated_hp": 0,
-    "total_account_hp": 423.3557596000804,
+    "total_account_hp": 423.3709570094286,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-09-06T12:35:57",
@@ -2786,7 +2785,7 @@
   {
     "delegator": "splinter100dedos",
     "delegated_hp": 0,
-    "total_account_hp": 5.166863244910233,
+    "total_account_hp": 5.167048722334357,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-01-27T06:04:51",
@@ -2797,7 +2796,7 @@
   {
     "delegator": "surfgurupro",
     "delegated_hp": 0,
-    "total_account_hp": 72.35766595910682,
+    "total_account_hp": 72.36026341773146,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-08-14T20:42:57",
@@ -2808,7 +2807,7 @@
   {
     "delegator": "surflimpo",
     "delegated_hp": 0,
-    "total_account_hp": 164.1525810512414,
+    "total_account_hp": 164.1584737169563,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-04-19T21:23:06",
@@ -2830,7 +2829,7 @@
   {
     "delegator": "tatianest",
     "delegated_hp": 0,
-    "total_account_hp": 0.22419524981619365,
+    "total_account_hp": 0.22420329786303872,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-02-28T20:56:54",
@@ -2841,7 +2840,7 @@
   {
     "delegator": "tatylayla",
     "delegated_hp": 0,
-    "total_account_hp": 99.32538088130087,
+    "total_account_hp": 99.3369497066241,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2020-03-03T22:06:39",
@@ -2852,7 +2851,7 @@
   {
     "delegator": "teteuzinho",
     "delegated_hp": 0,
-    "total_account_hp": 1.2837511619829083,
+    "total_account_hp": 1.283797245428019,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2023-05-16T01:46:33",
@@ -2863,7 +2862,7 @@
   {
     "delegator": "teu",
     "delegated_hp": 0,
-    "total_account_hp": 10.00122056494698,
+    "total_account_hp": 10.001579583666958,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-02-23T20:09:03",
@@ -2874,7 +2873,7 @@
   {
     "delegator": "thaliaperez",
     "delegated_hp": 0,
-    "total_account_hp": 47.05217114490131,
+    "total_account_hp": 47.053860199766866,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-09-13T14:32:33",
@@ -2907,7 +2906,7 @@
   {
     "delegator": "tucacheias",
     "delegated_hp": 0,
-    "total_account_hp": 26.695685490218324,
+    "total_account_hp": 26.69664379833396,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-03-31T01:01:42",
@@ -2918,7 +2917,7 @@
   {
     "delegator": "ukyron3",
     "delegated_hp": 0,
-    "total_account_hp": 0.0006169777547101974,
+    "total_account_hp": 0.000616999902663271,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-02-12T22:06:18",
@@ -2929,7 +2928,7 @@
   {
     "delegator": "unhurried",
     "delegated_hp": 0,
-    "total_account_hp": 65.17661916751895,
+    "total_account_hp": 65.17895884458477,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-11-08T16:25:30",
@@ -2951,7 +2950,7 @@
   {
     "delegator": "usergabs",
     "delegated_hp": 0,
-    "total_account_hp": 5.648112686858679,
+    "total_account_hp": 5.648315439930062,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-05-14T18:48:18",
@@ -2962,7 +2961,7 @@
   {
     "delegator": "vanessabarrostec",
     "delegated_hp": 0,
-    "total_account_hp": 6.882186208773226,
+    "total_account_hp": 6.882433261987109,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-08-16T13:01:36",
@@ -2973,7 +2972,7 @@
   {
     "delegator": "vcorioh",
     "delegated_hp": 0,
-    "total_account_hp": 22.7695296700938,
+    "total_account_hp": 22.770347039068277,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2021-08-10T15:15:42",
@@ -2984,7 +2983,7 @@
   {
     "delegator": "ventrinidad",
     "delegated_hp": 0,
-    "total_account_hp": 17.061163033278966,
+    "total_account_hp": 17.061775486216465,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-06-19T15:13:45",
@@ -2995,7 +2994,7 @@
   {
     "delegator": "vicvondoom",
     "delegated_hp": 0,
-    "total_account_hp": 0.0012662654893272791,
+    "total_account_hp": 0.0012663109450806224,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-07-31T16:16:57",
@@ -3006,7 +3005,7 @@
   {
     "delegator": "vini0",
     "delegated_hp": 0,
-    "total_account_hp": 0.0007321761962301185,
+    "total_account_hp": 0.0007322024795181493,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-11-26T22:47:09",
@@ -3017,7 +3016,7 @@
   {
     "delegator": "vitoragnelli",
     "delegated_hp": 0,
-    "total_account_hp": 24.14413106083012,
+    "total_account_hp": 24.144997774544922,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-05-30T03:30:15",
@@ -3028,7 +3027,7 @@
   {
     "delegator": "vonlecram",
     "delegated_hp": 0,
-    "total_account_hp": 57.83598580406188,
+    "total_account_hp": 57.838061970811445,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-09-28T21:26:36",
@@ -3050,7 +3049,7 @@
   {
     "delegator": "wallabra-wallet",
     "delegated_hp": 0,
-    "total_account_hp": 0.00014556230097069386,
+    "total_account_hp": 0.00014556752629200662,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-10-04T20:30:12",
@@ -3061,7 +3060,7 @@
   {
     "delegator": "wasye",
     "delegated_hp": 0,
-    "total_account_hp": 142.39804321302563,
+    "total_account_hp": 142.40315494542568,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-07-15T21:13:48",
@@ -3072,7 +3071,7 @@
   {
     "delegator": "wellingt556",
     "delegated_hp": 0,
-    "total_account_hp": 174.64110992621656,
+    "total_account_hp": 174.64737910379685,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-07-26T20:19:57",
@@ -3094,7 +3093,7 @@
   {
     "delegator": "wlfreitas",
     "delegated_hp": 0,
-    "total_account_hp": 13.00523316919112,
+    "total_account_hp": 13.00570002442495,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2025-09-26T20:11:12",
@@ -3105,7 +3104,7 @@
   {
     "delegator": "xgoivo",
     "delegated_hp": 0,
-    "total_account_hp": 34.504791152529165,
+    "total_account_hp": 34.50602978794093,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-04-10T15:57:45",
@@ -3116,7 +3115,7 @@
   {
     "delegator": "xtryhard",
     "delegated_hp": 0,
-    "total_account_hp": 0.0015116387392083172,
+    "total_account_hp": 0.001511693003245561,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2022-03-25T14:22:48",
@@ -3127,7 +3126,7 @@
   {
     "delegator": "yungbresciani",
     "delegated_hp": 0,
-    "total_account_hp": 462.01637564426915,
+    "total_account_hp": 462.0739772422807,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-10-11T16:00:09",
@@ -3138,7 +3137,7 @@
   {
     "delegator": "newnow497",
     "delegated_hp": 0,
-    "total_account_hp": 174.11286706181406,
+    "total_account_hp": 174.13212236067673,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-01-27T23:35:30",
@@ -3149,10 +3148,10 @@
   {
     "delegator": "ladyaryastark",
     "delegated_hp": 0,
-    "total_account_hp": 497.46851221313784,
+    "total_account_hp": 497.49737452710036,
     "token_balance": 0,
     "country_code": "BR",
-    "last_user_post": "2026-12-21T01:49:30",
+    "last_user_post": "2026-12-21T10:30:51",
     "next_withdrawal": "2026-12-23T00:48:21",
     "in_curation_trail": false,
     "last_vote_date": null
@@ -3160,7 +3159,7 @@
   {
     "delegator": "kedleona",
     "delegated_hp": 0,
-    "total_account_hp": 13.210876149066584,
+    "total_account_hp": 13.211350386367325,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2023-10-10T00:37:54",
@@ -3171,7 +3170,7 @@
   {
     "delegator": "samye2",
     "delegated_hp": 0,
-    "total_account_hp": 208.13469703117238,
+    "total_account_hp": 208.1421685444768,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2026-12-21T02:09:18",
@@ -3182,7 +3181,7 @@
   {
     "delegator": "thayavlis",
     "delegated_hp": 0,
-    "total_account_hp": 5.1114030495727,
+    "total_account_hp": 5.1115865361149915,
     "token_balance": 0,
     "country_code": "BR",
     "last_user_post": "2024-01-15T01:33:54",
@@ -3193,7 +3192,7 @@
   {
     "delegator": "forykw",
     "delegated_hp": 0,
-    "total_account_hp": 140454.64088426245,
+    "total_account_hp": 140459.6828533959,
     "token_balance": 0,
     "country_code": "PT_CERT",
     "last_user_post": "2026-12-18T01:18:06",
