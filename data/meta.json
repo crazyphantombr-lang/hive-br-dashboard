@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-22T18:40:40.537Z",
+  "last_updated": "2026-12-22T22:44:08.357Z",
   "versions": {
     "backend": "2.32.0",
     "node_env": "v18.20.8"
   },
   "total_delegators": 55,
-  "total_hp": 32628.415000000005,
-  "project_account_hp": 16605.893975812523,
+  "total_hp": 32628.886000000013,
+  "project_account_hp": 16606.132701852373,
   "total_hbr_staked": 5718.197065579997,
   "curation_trail_count": 78,
   "active_community_members": 286,
   "active_brazilians": 35,
-  "votes_24h": 17,
-  "votes_month_current": 259,
+  "votes_24h": 14,
+  "votes_month_current": 263,
   "votes_month_prev1": 375,
   "votes_month_prev2": 346,
   "activity_log": [
@@ -31,60 +31,60 @@
     {
       "user": "matheusggr",
       "old_val": 10524.08,
-      "new_val": 10537.5,
-      "diff": 13.42
+      "new_val": 10537.65,
+      "diff": 13.57
     },
     {
       "user": "tfranzini",
       "old_val": 3207.21,
-      "new_val": 3211.3,
-      "diff": 4.09
+      "new_val": 3211.34,
+      "diff": 4.14
     },
     {
       "user": "wiseagent",
       "old_val": 2519.46,
-      "new_val": 2522.68,
-      "diff": 3.21
+      "new_val": 2522.71,
+      "diff": 3.25
     },
     {
       "user": "mengao",
       "old_val": 2075.26,
-      "new_val": 2077.9,
-      "diff": 2.65
+      "new_val": 2077.93,
+      "diff": 2.68
     },
     {
       "user": "shiftrox",
       "old_val": 1104.15,
-      "new_val": 1105.56,
-      "diff": 1.41
+      "new_val": 1105.58,
+      "diff": 1.42
     },
     {
       "user": "rimurutempest",
       "old_val": 1070.75,
-      "new_val": 1072.11,
-      "diff": 1.37
+      "new_val": 1072.13,
+      "diff": 1.38
     },
     {
       "user": "gwajnberg",
       "old_val": 1062.29,
-      "new_val": 1063.65,
-      "diff": 1.36
+      "new_val": 1063.66,
+      "diff": 1.37
     },
     {
       "user": "kaibagt",
       "old_val": 1051.28,
-      "new_val": 1052.62,
-      "diff": 1.34
+      "new_val": 1052.64,
+      "diff": 1.36
     }
   ],
   "top_grower": {
     "delegator": "casagrande",
-    "growth": 37.42,
+    "growth": 37.421,
     "old_hp": 12.61,
-    "current_hp": 50.03
+    "current_hp": 50.031
   },
   "market": {
-    "hive_usd": 0.02750966,
+    "hive_usd": 0.02907325,
     "usd_brl": null
   }
 }
