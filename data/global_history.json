@@ -4304,14 +4304,14 @@
     "script_version": "2.32.0"
   },
   "2026-12-25": {
-    "total_votes": 12,
+    "total_votes": 14,
     "trail_count": 78,
     "active_brazilians": 35,
-    "total_hp": 49245.86,
-    "total_delegated_hp": 32636.07,
+    "total_hp": 49247.49,
+    "total_delegated_hp": 32637.15,
     "active_members": 286,
     "market": {
-      "hive_usd": 0.02937906,
+      "hive_usd": 0.02895418,
       "usd_brl": null
     },
     "script_version": "2.32.0"
