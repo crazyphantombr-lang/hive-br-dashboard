@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-27T21:50:25.929Z",
+  "last_updated": "2026-12-27T21:52:50.604Z",
   "versions": {
     "backend": "2.32.0",
     "node_env": "v18.20.8"
   },
   "total_delegators": 55,
-  "total_hp": 32642.628999999986,
-  "project_account_hp": 16643.99370475142,
+  "total_hp": 32642.631999999987,
+  "project_account_hp": 16643.995967500796,
   "total_hbr_staked": 5722.367065579997,
   "curation_trail_count": 78,
   "active_community_members": 286,
@@ -43,8 +43,8 @@
     {
       "user": "wiseagent",
       "old_val": 2520.56,
-      "new_val": 2523.77,
-      "diff": 3.21
+      "new_val": 2523.78,
+      "diff": 3.22
     },
     {
       "user": "mengao",
@@ -84,7 +84,7 @@
     "current_hp": 50.052
   },
   "market": {
-    "hive_usd": 0.02854144,
+    "hive_usd": 0.0287948,
     "usd_brl": null
   }
 }
