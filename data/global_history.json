@@ -4341,5 +4341,18 @@
       "usd_brl": null
     },
     "script_version": "2.32.0"
+  },
+  "2026-12-28": {
+    "total_votes": 12,
+    "trail_count": 78,
+    "active_brazilians": 34,
+    "total_hp": 49287.78,
+    "total_delegated_hp": 32643.39,
+    "active_members": 286,
+    "market": {
+      "hive_usd": 0.02775109,
+      "usd_brl": null
+    },
+    "script_version": "2.32.0"
   }
 }
