@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-30T23:13:27.173Z",
+  "last_updated": "2026-12-30T23:50:20.777Z",
   "versions": {
     "backend": "2.32.0",
     "node_env": "v18.20.8"
   },
   "total_delegators": 55,
-  "total_hp": 32651.096000000005,
-  "project_account_hp": 16648.312901973783,
+  "total_hp": 32651.166,
+  "project_account_hp": 16648.349372048608,
   "total_hbr_staked": 5722.367065579997,
   "curation_trail_count": 78,
   "active_community_members": 286,
@@ -31,14 +31,14 @@
     {
       "user": "matheusggr",
       "old_val": 10531.04,
-      "new_val": 10544.82,
-      "diff": 13.78
+      "new_val": 10544.85,
+      "diff": 13.81
     },
     {
       "user": "tfranzini",
       "old_val": 3209.33,
       "new_val": 3213.53,
-      "diff": 4.2
+      "diff": 4.21
     },
     {
       "user": "wiseagent",
@@ -62,12 +62,12 @@
       "user": "rimurutempest",
       "old_val": 1071.46,
       "new_val": 1072.86,
-      "diff": 1.4
+      "diff": 1.41
     },
     {
       "user": "gwajnberg",
       "old_val": 1062.99,
-      "new_val": 1064.38,
+      "new_val": 1064.39,
       "diff": 1.39
     },
     {
@@ -84,7 +84,7 @@
     "current_hp": 50.065
   },
   "market": {
-    "hive_usd": 0.02842966,
+    "hive_usd": 0.02847166,
     "usd_brl": null
   }
 }
