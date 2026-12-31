@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-31T04:49:59.182Z",
+  "last_updated": "2026-12-31T04:59:03.517Z",
   "versions": {
     "backend": "2.32.0",
     "node_env": "v18.20.8"
   },
   "total_delegators": 55,
-  "total_hp": 32651.743,
-  "project_account_hp": 16648.642614934677,
+  "total_hp": 32651.761000000002,
+  "project_account_hp": 16648.651679293205,
   "total_hbr_staked": 5722.367065579997,
   "curation_trail_count": 78,
   "active_community_members": 286,
@@ -25,8 +25,8 @@
     {
       "user": "matheusggr",
       "old_val": 10532.31,
-      "new_val": 10545.03,
-      "diff": 12.72
+      "new_val": 10545.04,
+      "diff": 12.73
     },
     {
       "user": "tfranzini",
@@ -84,7 +84,7 @@
     "current_hp": 50.066
   },
   "market": {
-    "hive_usd": 0.02893093,
+    "hive_usd": 0.02896987,
     "usd_brl": null
   }
 }
