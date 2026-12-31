@@ -1,90 +1,90 @@
 {
-  "last_updated": "2026-12-30T23:50:20.777Z",
+  "last_updated": "2026-12-31T04:49:59.182Z",
   "versions": {
     "backend": "2.32.0",
     "node_env": "v18.20.8"
   },
   "total_delegators": 55,
-  "total_hp": 32651.166,
-  "project_account_hp": 16648.349372048608,
+  "total_hp": 32651.743,
+  "project_account_hp": 16648.642614934677,
   "total_hbr_staked": 5722.367065579997,
   "curation_trail_count": 78,
   "active_community_members": 286,
   "active_brazilians": 33,
-  "votes_24h": 10,
-  "votes_month_current": 356,
-  "votes_month_prev1": 375,
-  "votes_month_prev2": 334,
+  "votes_24h": 11,
+  "votes_month_current": 365,
+  "votes_month_prev1": 365,
+  "votes_month_prev2": 327,
   "activity_log": [
     {
       "user": "elderdark",
-      "old_val": 1047.84,
+      "old_val": 1047.96,
       "new_val": 0,
-      "diff": -1047.84
-    },
-    {
-      "user": "casagrande",
-      "old_val": 12.64,
-      "new_val": 50.06,
-      "diff": 37.43
+      "diff": -1047.96
     },
     {
       "user": "matheusggr",
-      "old_val": 10531.04,
-      "new_val": 10544.85,
-      "diff": 13.81
+      "old_val": 10532.31,
+      "new_val": 10545.03,
+      "diff": 12.72
     },
     {
       "user": "tfranzini",
-      "old_val": 3209.33,
-      "new_val": 3213.53,
-      "diff": 4.21
+      "old_val": 3209.72,
+      "new_val": 3213.59,
+      "diff": 3.87
     },
     {
       "user": "wiseagent",
-      "old_val": 2521.13,
-      "new_val": 2524.43,
-      "diff": 3.3
+      "old_val": 2521.43,
+      "new_val": 2524.48,
+      "diff": 3.05
     },
     {
       "user": "mengao",
-      "old_val": 2076.63,
-      "new_val": 2079.35,
-      "diff": 2.72
+      "old_val": 2076.88,
+      "new_val": 2079.39,
+      "diff": 2.51
     },
     {
       "user": "shiftrox",
-      "old_val": 1104.88,
-      "new_val": 1106.33,
-      "diff": 1.45
+      "old_val": 1105.02,
+      "new_val": 1106.35,
+      "diff": 1.33
     },
     {
       "user": "rimurutempest",
-      "old_val": 1071.46,
-      "new_val": 1072.86,
-      "diff": 1.41
+      "old_val": 1071.59,
+      "new_val": 1072.88,
+      "diff": 1.29
     },
     {
       "user": "gwajnberg",
-      "old_val": 1062.99,
-      "new_val": 1064.39,
-      "diff": 1.39
+      "old_val": 1063.12,
+      "new_val": 1064.41,
+      "diff": 1.29
     },
     {
       "user": "kaibagt",
-      "old_val": 1051.98,
-      "new_val": 1053.36,
-      "diff": 1.38
+      "old_val": 1052.11,
+      "new_val": 1053.38,
+      "diff": 1.27
+    },
+    {
+      "user": "blessskateshop",
+      "old_val": 1026.64,
+      "new_val": 1027.88,
+      "diff": 1.24
     }
   ],
   "top_grower": {
     "delegator": "casagrande",
-    "growth": 37.443999999999996,
+    "growth": 37.445,
     "old_hp": 12.621,
-    "current_hp": 50.065
+    "current_hp": 50.066
   },
   "market": {
-    "hive_usd": 0.02847166,
+    "hive_usd": 0.02893093,
     "usd_brl": null
   }
 }
